@@ -1,4 +1,4 @@
-# App
+# 개발 문서
 
 ## Home
 - SetTakePictureTypeUseCase / 타이머 혹은 동작찍기 상태 저장 / 
