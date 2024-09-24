@@ -9,18 +9,7 @@
 
 ### ...
 
-
-
-## 페이즈별 구분
-
-### Phase 1
-- 프로젝트 기본 구조
-
-### Phase 2
-
-### Phase 3
-
-
+___
 
 ## Hardware Interface
 
