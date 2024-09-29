@@ -26,19 +26,20 @@
 
 - GetCameraPreviewStreamUseCase / 안드로이드 기기 카메라 프리뷰 수신 / CameraView?
 - GetCameraPhotoUseCase / 안드로이드 기기 카메라 사진 촬영 / file_url (String) or mediastore
-
-
-
+> 촬영된 이미지 세트 url을 navigation으로 ShareScreen으로 넘김
 
 ### Share
 - GetPhotoFrameTypeUseCase / 프레임 종류 가져오기 / Shared Pref.
+- GeneratePhotoFrameUseCase / 네컷 사진 생성 및 디스크에 저장
+- SendPhotoAndGetShareUrlUseCase / 서버로 네컷 사진을 보냄
+- GenerateQRCodeUseCase / QR코드 생성
+- PrintPhotoUseCase / 사진 출력
 
+### Constants (Policies)
+- `COUNT_CAMERA_TAKE`: phase2 -> 4장만 찍음
+- `CAMERA_TIMER`: 타이머 -> 10초
 
-### Constants
-- phase2 -> 4장만 찍음
-- 타이머 -> 10초
-
-___
+---
 
 ## Hardware Interface
 
