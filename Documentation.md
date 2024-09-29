@@ -8,8 +8,11 @@
 - 
 
 ### Camera
-- GetDSLRPreviewStreamUseCase / 외부 카메라 프리뷰 수신 / MjpegView?
-- GetDSLRPhotoUseCase / 외부 카메라 사진 촬영 / file_url (String)
+- GetExternalCameraPreviewStreamUseCase / 외부 카메라 프리뷰 수신 / MjpegView?
+- GetExternalCameraPhotoUseCase / 외부 카메라 사진 촬영 / file_url (String)
+
+- GetCameraPreviewStreamUseCase / 안드로이드 기기 카메라 프리뷰 수신 / MjpegView?
+- GetCameraPhotoUseCase / 안드로이드 기기 카메라 사진 촬영 / file_url (String)
 
 ### ...
 
