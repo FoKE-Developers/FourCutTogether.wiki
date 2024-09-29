@@ -1,20 +1,42 @@
 ## Use Cases
+- 이름 / 동작 / output / 구현방향 / 담당자 / 일정
+- Usecase: external -> presenter
 
 ### Home
-- 이름 / 동작 / output / 구현방향
-- ~~SetTakePictureTypeUseCase / 타이머 혹은 동작찍기 상태 저장~~
+- X
 
-### Share
-- 
+### Settings
+- GetCameraSourceTypeUseCase / 안드로이드 혹은 외장 카메라 사용 설정 값 가져오기 / Shared Pref.
+- SetCameraSourceTypeUseCase / 안드로이드 혹은 외장 카메라 사용 설정 / Shared Pref.
+- GetAndroidCameraLensFacingUseCase / 안드로이드 카메라 방향 설정 가져오기 / ~~Shared Pref.~~ `LENS_FACING_FRONT`로 하드코딩
+- [TBD] ~~SetAndroidCameraTypeUseCase / 안드로이드 혹은 외장 카메라 사용 설정 값 가져오기 / Shared Pref.~~
+- GetExternalCameraIPUseCase / 외장 카메라 IP 가져오기 / Shared Pref.
+- SetExternalCameraIPUseCase / 외장 카메라 IP 설정 / Shared Pref.
+
+### Select Frame
+- SetPhotoFrameTypeUseCase / 프레임 종류 설정 / Shared Pref.
+- [TBD] ~~GetPhotoFrameTypeUseCase / 프레임 종류 가져오기 / Shared Pref.~~
+
+### Select Method
+- X
 
 ### Camera
 - GetExternalCameraPreviewStreamUseCase / 외부 카메라 프리뷰 수신 / MjpegView?
 - GetExternalCameraPhotoUseCase / 외부 카메라 사진 촬영 / file_url (String)
 
-- GetCameraPreviewStreamUseCase / 안드로이드 기기 카메라 프리뷰 수신 / MjpegView?
-- GetCameraPhotoUseCase / 안드로이드 기기 카메라 사진 촬영 / file_url (String)
+- GetCameraPreviewStreamUseCase / 안드로이드 기기 카메라 프리뷰 수신 / CameraView?
+- GetCameraPhotoUseCase / 안드로이드 기기 카메라 사진 촬영 / file_url (String) or mediastore
 
-### ...
+
+
+
+### Share
+- GetPhotoFrameTypeUseCase / 프레임 종류 가져오기 / Shared Pref.
+
+
+### Constants
+- phase2 -> 4장만 찍음
+- 타이머 -> 10초
 
 ___
 
