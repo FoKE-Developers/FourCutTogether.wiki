@@ -1,11 +1,15 @@
 ## Use Cases
 
 ### Home
-- 이름 / 동작 / 구현방향
+- 이름 / 동작 / output / 구현방향
 - ~~SetTakePictureTypeUseCase / 타이머 혹은 동작찍기 상태 저장~~
 
 ### Share
 - 
+
+### Camera
+- GetDSLRPreviewStreamUseCase / 외부 카메라 프리뷰 수신 / MjpegView?
+- GetDSLRPhotoUseCase / 외부 카메라 사진 촬영 / file_url (String)
 
 ### ...
 
