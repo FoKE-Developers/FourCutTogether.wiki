@@ -6,8 +6,8 @@
 - X
 
 ### Settings
-- GetCameraSourceTypeUseCase / 안드로이드 혹은 외장 카메라 사용 설정 값 가져오기 / Shared Pref.
-- SetCameraSourceTypeUseCase / 안드로이드 혹은 외장 카메라 사용 설정 / Shared Pref.
+- GetCameraSourceTypeUseCase / 안드로이드 혹은 외장 카메라 사용 설정 값 가져오기 / Internal & External / Shared Pref. / 도균 / 
+- SetCameraSourceTypeUseCase / 안드로이드 혹은 외장 카메라 사용 설정 / Internal & External / Shared Pref. / 도균 / 
 - GetAndroidCameraLensFacingUseCase / 안드로이드 카메라 방향 설정 가져오기 / ~~Shared Pref.~~ `LENS_FACING_FRONT`로 하드코딩
 - [TBD] ~~SetAndroidCameraTypeUseCase / 안드로이드 혹은 외장 카메라 사용 설정 값 가져오기 / Shared Pref.~~
 - GetExternalCameraIPUseCase / 외장 카메라 IP 가져오기 / Shared Pref.
