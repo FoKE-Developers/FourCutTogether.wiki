@@ -8,7 +8,7 @@
 ### Settings
 - ~~GetCameraSourceTypeUseCase~~ / 안드로이드 혹은 외장 카메라 사용 설정 값 가져오기 / Internal & External / Shared Pref. / 도균 / 
 - ~~SetCameraSourceTypeUseCase~~ / 안드로이드 혹은 외장 카메라 사용 설정 / Internal & External / Shared Pref. / 도균 / 
-- GetAndroidCameraLensFacingUseCase / 안드로이드 카메라 방향 설정 가져오기 / ~~Shared Pref.~~ `LENS_FACING_FRONT`로 하드코딩
+- [TBD] GetAndroidCameraLensFacingUseCase / 안드로이드 카메라 방향 설정 가져오기 / ~~Shared Pref.~~ `LENS_FACING_FRONT`로 하드코딩
 - [TBD] ~~SetAndroidCameraTypeUseCase / 안드로이드 혹은 외장 카메라 사용 설정 값 가져오기 / Shared Pref.~~
 - ~~GetExternalCameraIPUseCase~~ / 외장 카메라 IP 가져오기 / Shared Pref. / 준철 /
 - ~~SetExternalCameraIPUseCase~~ / 외장 카메라 IP 설정 / Shared Pref. / 준철 /
@@ -30,8 +30,8 @@
 
 ### Share
 - GetPhotoFrameTypeUseCase / 프레임 종류 가져오기 / Shared Pref.
-- GeneratePhotoFrameUseCase / 네컷 사진 생성 및 디스크에 저장
-- SendPhotoAndGetShareUrlUseCase / 서버로 네컷 사진을 보냄
+- ~~GeneratePhotoFrameUseCase~~ / 네컷 사진 생성 및 디스크에 저장
+- ~~SendPhotoAndGetShareUrlUseCase~~ / 서버로 네컷 사진을 보냄
 - GenerateQRCodeUseCase / QR코드 생성
 - PrintPhotoUseCase / 사진 출력
 
