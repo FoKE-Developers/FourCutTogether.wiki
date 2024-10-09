@@ -8,7 +8,7 @@
 ### Settings
 - ~~GetCameraSourceTypeUseCase~~ / 안드로이드 혹은 외장 카메라 사용 설정 값 가져오기 / Internal & External / Shared Pref. / 도균 / 
 - ~~SetCameraSourceTypeUseCase~~ / 안드로이드 혹은 외장 카메라 사용 설정 / Internal & External / Shared Pref. / 도균 / 
-- [TBD] GetAndroidCameraLensFacingUseCase / 안드로이드 카메라 방향 설정 가져오기 / ~~Shared Pref.~~ `LENS_FACING_FRONT`로 하드코딩
+- [TBD] ~~GetAndroidCameraLensFacingUseCase / 안드로이드 카메라 방향 설정 가져오기 / ~~Shared Pref.~~ `LENS_FACING_FRONT`로 하드코딩~~
 - [TBD] ~~SetAndroidCameraTypeUseCase / 안드로이드 혹은 외장 카메라 사용 설정 값 가져오기 / Shared Pref.~~
 - ~~GetExternalCameraIPUseCase~~ / 외장 카메라 IP 가져오기 / Shared Pref. / 준철 /
 - ~~SetExternalCameraIPUseCase~~ / 외장 카메라 IP 설정 / Shared Pref. / 준철 /
@@ -24,8 +24,8 @@
 - ~~GetExternalCameraPreviewStreamUseCase~~ / 외부 카메라 프리뷰 수신 / MjpegView?
 - ~~GetExternalCameraPhotoUseCase~~ / 외부 카메라 사진 촬영 / file_url (String)
 
-- [TBD] GetCameraPreviewStreamUseCase / 안드로이드 기기 카메라 프리뷰 수신 / CameraView?
-- [TBD] GetCameraPhotoUseCase / 안드로이드 기기 카메라 사진 촬영 / file_url (String) or mediastore
+- [TBD] ~~GetCameraPreviewStreamUseCase / 안드로이드 기기 카메라 프리뷰 수신 / CameraView?~~
+- [TBD] ~~GetCameraPhotoUseCase / 안드로이드 기기 카메라 사진 촬영 / file_url (String) or mediastore~~
 > 촬영된 이미지 세트 url을 navigation으로 ShareScreen으로 넘김
 
 ### Share
